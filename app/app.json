@@ -1,0 +1,52 @@
+{
+  "expo": {
+    "name": "KinChat",
+    "slug": "kinchat",
+    "scheme": "kinchat",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.family.kinchat"
+    },
+    "android": {
+      "package": "com.family.kinchat",
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F2F1",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      "expo-secure-store",
+      [
+        "expo-audio",
+        { "microphonePermission": "KinChat uses the microphone to record voice and video messages for your family." }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "KinChat uses the camera to record video messages for your family.",
+          "microphonePermission": "KinChat uses the microphone to record voice and video messages for your family.",
+          "recordAudioAndroid": true
+        }
+      ],
+      "expo-notifications"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "defaultServerUrl": "http://192.168.1.10:3000"
+    }
+  }
+}
